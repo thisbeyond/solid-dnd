@@ -43,6 +43,9 @@
   "scripts": {
     "build": "tsup",
     "watch": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui",
     "prepublishOnly": "pnpm run build",
     "release": "release-it"
   },
@@ -55,12 +58,18 @@
   },
   "devDependencies": {
     "@release-it/keep-a-changelog": "^3.1.0",
+    "@solidjs/testing-library": "^0.8.10",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@vitest/ui": "^4.0.13",
+    "jsdom": "^27.2.0",
     "prettier": "^2.7.1",
     "release-it": "^15.5.0",
+    "solid-js": "^1.5",
     "tsup": "^6.5.0",
     "tsup-preset-solid": "^0.1.4",
-    "solid-js": "^1.5",
-    "typescript": "^4.8.4"
+    "typescript": "^4.8.4",
+    "vite-plugin-solid": "^2.11.10",
+    "vitest": "^4.0.13"
   },
   "publishConfig": {
     "access": "public"
