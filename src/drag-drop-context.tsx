@@ -579,7 +579,7 @@ const DragDropProvider: ParentComponent<DragDropContextProps> = (
     for (const key in eventMap) {
       let handlerKey = key;
       if (asHandlers) {
-        handlerKey = `on${key}`;
+        handlerKey = `on:${key}`;
       }
       listeners[handlerKey] = (event) => {
         for (const { activator } of eventMap[key]) {
